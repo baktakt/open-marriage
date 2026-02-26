@@ -30,18 +30,18 @@
 
     "dependencies": {
         "async"              : "0.2.x",
-        "bower"              : "1.2.x",
+        "bower"              : "1.8.x",
         "combohandler"       : "0.2.x",
         "csv"                : "0.3.x",
         "db-migrate"         : "0.4.x",
         "deep-freeze"        : "latest",
-        "express"            : "3.2.x",
+        "express"            : "4.22.x",
         "express-slash"      : "latest",
         "express-state"      : "latest",
         "express3-handlebars": "latest",
-        "handlebars"         : "1.0.x",
-        "pg"                 : "1.1.x",
-        "request"            : "2.25.0"
+        "handlebars"         : "4.7.x",
+        "pg"                 : "2.11.x",
+        "request"            : "2.88.2"
     },
 
     "scripts": {
